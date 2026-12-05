@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BriefReady
 
 BriefReady turns an informal client request into a structured, evidence-backed analysis: confirmed, unclear, and missing requirements; vague-term flags; a brief made from confirmed source quotes; a deliverables checklist; and prioritized clarification questions.
@@ -110,3 +111,6 @@ Keep genuine individual work in reviewed commits. Disclose the AI service and re
 - Vague phrase detection is a fixed, intentionally small list, not exhaustive.
 - The generated brief uses exact confirmed source excerpts rather than rewriting the request, to reduce unsupported claims.
 - There is no account system, database, saved project history, export integration, or automated deployment.
+=======
+# BriefReady
+>>>>>>> 85606e96be2f28529dd137d858a91296453ec46f
